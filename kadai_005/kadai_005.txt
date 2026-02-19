@@ -1,0 +1,15 @@
+PS C:\Users\niwah\OneDrive\デスクトップ\git_tutorial\git_challenge> git add . 
+PS C:\Users\niwah\OneDrive\デスクトップ\git_tutorial\git_challenge> git commit -m "一回めのコミット"
+[main 8899679] 一回めのコミット
+ 1 file changed, 1 insertion(+)
+ create mode 100644 git_challenge/hello_world.txt
+PS C:\Users\niwah\OneDrive\デスクトップ\git_tutorial\git_challenge> git add .
+PS C:\Users\niwah\OneDrive\デスクトップ\git_tutorial\git_challenge> git commit -m "2 回目のコミット"
+[main afcf0cd] 2回目のコミット
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+PS C:\Users\niwah\OneDrive\デスクトップ\git_tutorial\git_challenge> git log --oneline
+
+afcf0cd (HEAD -> main) 2回目のコミット
+8899679 一回めのコミット
+5d0a9dd 最初のコミット
+PS C:\Users\niwah\OneDrive\デスクトップ\git_tutorial\git_challenge> 
